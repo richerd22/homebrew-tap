@@ -2,8 +2,7 @@ cask "floe" do
   version "0.2.1"
   sha256 "720d322862de786bb2ed1418bc20175a6024660bf006542aeb2d512b1116b36c"
 
-  url "https://floe-updates.thirdpolararch.workers.dev/Floe-#{version}.dmg",
-      verified: "floe-updates.thirdpolararch.workers.dev/"
+  url "https://floe-updates.thirdpolararch.workers.dev/Floe-#{version}.dmg"
   name "Floe"
   desc "Local file actions and media conversion utility"
   homepage "https://floe.cold.fyi/"
